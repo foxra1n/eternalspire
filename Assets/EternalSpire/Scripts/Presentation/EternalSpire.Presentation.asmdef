@@ -1,0 +1,10 @@
+{
+    "name": "EternalSpire.Presentation",
+    "references": [
+        "EternalSpire.Core",
+        "EternalSpire.Data",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "UnityEngine.UI"
+    ]
+}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34a3ab080d222ba49b07a89470fe9d73, type: 3}
+  m_Name: shoichi_blood_daggers
+  m_EditorClassIdentifier: EternalSpire.Data::EternalSpire.Data.EquipmentDef
+  id: shoichi_blood_daggers
+  nameKey: equip.shoichi_blood_daggers.name
+  icon: {fileID: 0}
+  slot: 0
+  grade: 6
+  weaponSkillCard: {fileID: 11400000, guid: 1c8f402dad05cfb46b03d64e1bdf08a2, type: 2}
+  allowedFor: 02000000
+  maxHpBonus: 0
+  damageBonus: 4
+  energyBonus: 1

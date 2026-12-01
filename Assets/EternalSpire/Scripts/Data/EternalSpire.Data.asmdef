@@ -1,0 +1,16 @@
+{
+    "name": "EternalSpire.Data",
+    "rootNamespace": "EternalSpire.Data",
+    "references": [
+        "EternalSpire.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

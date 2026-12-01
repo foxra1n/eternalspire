@@ -1,0 +1,523 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a4d1042d37897f4680afe23893348b7, type: 3}
+  m_Name: StringTable
+  m_EditorClassIdentifier: EternalSpire.Data::EternalSpire.Data.StringTable
+  entries:
+  - key: card.strike.name
+    value: "\uD0C0\uACA9"
+  - key: card.strike.desc
+    value: "\uD53C\uD574\uB97C 6 \uC90D\uB2C8\uB2E4."
+  - key: card.defend.name
+    value: "\uC218\uBE44"
+  - key: card.defend.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 5 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.ally_estelle_shield.name
+    value: "\uC5D0\uC2A4\uD154: \uBC29\uD328 \uBC29\uC5B4"
+  - key: card.ally_estelle_shield.desc
+    value: "\uC5D0\uC2A4\uD154\uC774 \uBC29\uD328\uB97C \uB4ED\uB2C8\uB2E4. \uBC29\uC5B4\uB3C4\uB97C
+      8 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.ally_johan_blessing.name
+    value: "\uC694\uD55C: \uCD95\uBCF5\uC758 \uBE5B"
+  - key: card.ally_johan_blessing.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 5 \uC5BB\uC2B5\uB2C8\uB2E4. \uC801\uC5D0\uAC8C
+      \uC57D\uD654 2\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.ally_mai_couture.name
+    value: "\uB9C8\uC774: \uC624\uB728 \uAFB8\uB6F0\uB974"
+  - key: card.ally_mai_couture.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 6 \uC5BB\uC2B5\uB2C8\uB2E4. \uCE74\uB4DC\uB97C
+      1\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.li_weapon_d.name
+    value: "\uB9F9\uB8E1\uACFC\uAC15"
+  - key: card.li_weapon_d.desc
+    value: "\uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 5 \uC90D\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.shoichi_weapon_d.name
+    value: "\uB9DD\uD1A0\uC640 \uB2E8\uAC80"
+  - key: card.shoichi_weapon_d.desc
+    value: "\uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.eva_weapon_d.name
+    value: "\uBCC4\uC758 \uC18C\uC6A9\uB3CC\uC774"
+  - key: card.eva_weapon_d.desc
+    value: "VF 2\uB97C \uCDA9\uC804\uD569\uB2C8\uB2E4. \uD53C\uD574\uB97C 5 \uC90D\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.li_drink.name
+    value: "\uC220 \uB9C8\uC2DC\uAE30"
+  - key: card.li_drink.desc
+    value: "\uCDE8\uAE30 1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uCDE8\uAE30 5\uC5D0 \uB3C4\uB2EC\uD558\uBA74
+      \uB9CC\uCDE8\uD569\uB2C8\uB2E4."
+  - key: card.li_hoyeongak_3.name
+    value: "\uD638\uC5F0\uAC01 3\uD0C0"
+  - key: card.li_hoyeongak_3.desc
+    value: "\uD1A0\uD070. \uD53C\uD574\uB97C 4 \uC90D\uB2C8\uB2E4. 1\uD0C0\uAC00
+      \uCDE8\uAE30\uB97C \uC18C\uBAA8\uD588\uB2E4\uBA74 2\uD68C \uD0C0\uACA9\uD558\uACE0
+      \uD0C0\uACA9\uB2F9 \uD53C\uD574 +3. \uC18C\uBA78."
+  - key: card.li_hoyeongak_2.name
+    value: "\uD638\uC5F0\uAC01 2\uD0C0"
+  - key: card.li_hoyeongak_2.desc
+    value: "\uD1A0\uD070. \uD53C\uD574\uB97C 4 \uC90D\uB2C8\uB2E4. \uD638\uC5F0\uAC01
+      3\uD0C0\uB97C \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4. 1\uD0C0\uAC00 \uCDE8\uAE30\uB97C
+      \uC18C\uBAA8\uD588\uB2E4\uBA74 2\uD68C \uD0C0\uACA9\uD558\uACE0 \uD0C0\uACA9\uB2F9
+      \uD53C\uD574 +3. \uC18C\uBA78."
+  - key: card.li_hoyeongak.name
+    value: "\uD638\uC5F0\uAC01"
+  - key: card.li_hoyeongak.desc
+    value: "\uCDE8\uAD8C. \uD53C\uD574\uB97C 6 \uC90D\uB2C8\uB2E4. \uD638\uC5F0\uAC01
+      2\uD0C0\uB97C \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4. \uCDE8\uAE30\uAC00 \uC788\uC73C\uBA74
+      1 \uC18C\uBAA8\uD574 2\uD68C \uD0C0\uACA9\uD558\uACE0 \uD0C0\uACA9\uB2F9 \uD53C\uD574
+      +3 (2\uD0C0\xB73\uD0C0\uB3C4 \uAC15\uD654)."
+  - key: card.li_booze_splash.name
+    value: "\uC220 \uBFCC\uB9AC\uAE30"
+  - key: card.li_booze_splash.desc
+    value: "\uCDE8\uAD8C. \uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4.
+      \uCDE8\uAE30\uAC00 \uC788\uC73C\uBA74 1 \uC18C\uBAA8\uD574 2\uD68C \uD0C0\uACA9\uD558\uACE0
+      \uD0C0\uACA9\uB2F9 \uD53C\uD574 +3, \uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uC57D\uD654
+      1\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.li_ultimate.name
+    value: "\uCDE8\uD638\uACA9\uD30C\uC0B0"
+  - key: card.li_ultimate.desc
+    value: "\uCDE8\uAE30\uB97C \uBAA8\uB450 \uC18C\uBAA8\uD574 \uADF8 \uC218\uB9CC\uD07C
+      6 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4. 3 \uC774\uC0C1\uC774\uBA74 \uC801\uC758
+      \uD589\uB3D9\uC744 \uCDE8\uC18C\uD569\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.li_drunken_flurry.name
+    value: "\uCDE8\uAD8C \uC5F0\uD0C0"
+  - key: card.li_drunken_flurry.desc
+    value: "\uD1A0\uD070. \uD53C\uD574\uB97C 3 \uC90D\uB2C8\uB2E4."
+  - key: card.shoichi_biyak.name
+    value: "\uBE44\uC57D"
+  - key: card.shoichi_biyak.desc
+    value: "\uD1A0\uD070. \uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 5 \uC90D\uB2C8\uB2E4.
+      \uBD80\uB2F9\uC774\uB4DD 1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. 3\uCD08 \uB4A4 \uC0AC\uB77C\uC9C0\uBA70,
+      \uB2A6\uAC8C \uC4F8\uC218\uB85D \uD53C\uD574\uAC00 \uC904\uC5B4\uB4ED\uB2C8\uB2E4.
+      \uC18C\uBA78."
+  - key: card.shoichi_q2.name
+    value: "\uB2E8\uAC80 \uBD84\uC0AC"
+  - key: card.shoichi_q2.desc
+    value: "\uD1A0\uD070. \uD53C\uD574\uB97C 4 \uC90D\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uBE44\uC57D 1\uC7A5\uC744 \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4.
+      \uC18C\uBA78."
+  - key: card.shoichi_pyori.name
+    value: "\uD45C\uB9AC"
+  - key: card.shoichi_pyori.desc
+    value: "\uD53C\uD574\uB97C 5 \uC90D\uB2C8\uB2E4. \uB2E8\uAC80 \uBD84\uC0AC\uB97C
+      \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_negotiation.name
+    value: "\uD611\uC0C1"
+  - key: card.shoichi_negotiation.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 3 \uC5BB\uC2B5\uB2C8\uB2E4. \uBE44\uC57D 1\uC7A5\uC744
+      \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_ultimate.name
+    value: "\uBB34\uC790\uBE44"
+  - key: card.shoichi_ultimate.desc
+    value: "\uD53C\uD574\uB97C 5 \uC90D\uB2C8\uB2E4. \uBE44\uC57D 4\uC7A5\uC744 \uC190\uC5D0
+      \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.eva_light_triad.name
+    value: "\uBE5B\uC758 \uD2B8\uB77C\uC774\uC5B4\uB4DC"
+  - key: card.eva_light_triad.desc
+    value: "\uD53C\uD574\uB97C 3\uC529 2\uBC88 \uC90D\uB2C8\uB2E4. VF 2\uB97C \uCDA9\uC804\uD569\uB2C8\uB2E4."
+  - key: card.eva_binding_light.name
+    value: "\uC18D\uBC15\uC758 \uBE5B"
+  - key: card.eva_binding_light.desc
+    value: "VF 6 \uC18C\uBAA8. \uC801\uC5D0\uAC8C \uC57D\uD654 2\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4.
+      \uC18C\uBA78."
+  - key: card.eva_ultimate.name
+    value: "VF \uBC29\uCD9C"
+  - key: card.eva_ultimate.desc
+    value: "VF\uB97C \uBAA8\uB450 \uC18C\uBAA8\uD569\uB2C8\uB2E4(\uCD5C\uC18C 3).
+      VF 1\uB2F9 \uD53C\uD574\uB97C 3 \uC90D\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_kihap.name
+    value: "\uAE30\uD569"
+  - key: card.common_kihap.desc
+    value: "\uC774\uBC88 \uD134 \uB3D9\uC548 \uD798 2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_deadly_prep.name
+    value: "\uCE58\uBA85\uC801 \uC900\uBE44"
+  - key: card.shoichi_deadly_prep.desc
+    value: "\uC774\uBC88 \uD134 \uB3D9\uC548 \uD798 3\uC744 \uC5BB\uC2B5\uB2C8\uB2E4.
+      \uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.common_battle_focus.name
+    value: "\uC804\uD22C \uC9D1\uC911"
+  - key: card.common_battle_focus.desc
+    value: "\uC5D0\uB108\uC9C0\uB97C 1 \uC5BB\uC2B5\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_reserve.name
+    value: "\uC5EC\uB825 \uCD95\uC801"
+  - key: card.common_reserve.desc
+    value: "\uB2E4\uC74C \uD134 \uC2DC\uC791 \uC2DC \uC5D0\uB108\uC9C0\uB97C 2 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.common_tactical_draw.name
+    value: "\uC804\uC220 \uC7AC\uC815\uBE44"
+  - key: card.common_tactical_draw.desc
+    value: "\uCE74\uB4DC\uB97C 3\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.common_quick_search.name
+    value: "\uBE60\uB978 \uD0D0\uC0C9"
+  - key: card.common_quick_search.desc
+    value: "\uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_bash.name
+    value: "\uAC15\uD0C0"
+  - key: card.common_bash.desc
+    value: "\uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4. \uC801\uC5D0\uAC8C \uCDE8\uC57D
+      2\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.common_twin_strike.name
+    value: "\uC5F0\uC18D \uBCA0\uAE30"
+  - key: card.common_twin_strike.desc
+    value: "\uD53C\uD574\uB97C 4\uC529 2\uBC88 \uC90D\uB2C8\uB2E4."
+  - key: card.common_cleave.name
+    value: "\uD68C\uC804 \uBCA0\uAE30"
+  - key: card.common_cleave.desc
+    value: "\uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4."
+  - key: card.common_dagger_throw.name
+    value: "\uB2E8\uAC80 \uD22C\uCC99"
+  - key: card.common_dagger_throw.desc
+    value: "\uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4. \uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uACE0
+      1\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: card.common_acrobatics.name
+    value: "\uACE1\uC608"
+  - key: card.common_acrobatics.desc
+    value: "\uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uACE0 \uC190\uC5D0\uC11C 1\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: card.common_prepared.name
+    value: "\uC0AC\uC804 \uC900\uBE44"
+  - key: card.common_prepared.desc
+    value: "\uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uACE0 \uC190\uC5D0\uC11C 1\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: card.strike_plus.name
+    value: "\uD0C0\uACA9+"
+  - key: card.strike_plus.desc
+    value: "\uD53C\uD574\uB97C 9 \uC90D\uB2C8\uB2E4."
+  - key: card.defend_plus.name
+    value: "\uC218\uBE44+"
+  - key: card.defend_plus.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 8 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.ally_estelle_shield_plus.name
+    value: "\uC5D0\uC2A4\uD154: \uBC29\uD328 \uBC29\uC5B4+"
+  - key: card.ally_estelle_shield_plus.desc
+    value: "\uC5D0\uC2A4\uD154\uC774 \uBC29\uD328\uB97C \uB4ED\uB2C8\uB2E4. \uBC29\uC5B4\uB3C4\uB97C
+      11 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.ally_johan_blessing_plus.name
+    value: "\uC694\uD55C: \uCD95\uBCF5\uC758 \uBE5B+"
+  - key: card.ally_johan_blessing_plus.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 7 \uC5BB\uC2B5\uB2C8\uB2E4. \uC801\uC5D0\uAC8C
+      \uC57D\uD654 3\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.ally_mai_couture_plus.name
+    value: "\uB9C8\uC774: \uC624\uB728 \uAFB8\uB6F0\uB974+"
+  - key: card.ally_mai_couture_plus.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 8 \uC5BB\uC2B5\uB2C8\uB2E4. \uCE74\uB4DC\uB97C
+      2\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.li_drink_plus.name
+    value: "\uC220 \uB9C8\uC2DC\uAE30+"
+  - key: card.li_drink_plus.desc
+    value: "\uCDE8\uAE30 2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uCDE8\uAE30 5\uC5D0 \uB3C4\uB2EC\uD558\uBA74
+      \uB9CC\uCDE8\uD569\uB2C8\uB2E4."
+  - key: card.li_hoyeongak_plus.name
+    value: "\uD638\uC5F0\uAC01+"
+  - key: card.li_hoyeongak_plus.desc
+    value: "\uCDE8\uAD8C. \uD53C\uD574\uB97C 9 \uC90D\uB2C8\uB2E4. \uD638\uC5F0\uAC01
+      2\uD0C0\uB97C \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4. \uCDE8\uAE30\uAC00 \uC788\uC73C\uBA74
+      1 \uC18C\uBAA8\uD574 2\uD68C \uD0C0\uACA9\uD558\uACE0 \uD0C0\uACA9\uB2F9 \uD53C\uD574
+      +3 (2\uD0C0\xB73\uD0C0\uB3C4 \uAC15\uD654)."
+  - key: card.li_booze_splash_plus.name
+    value: "\uC220 \uBFCC\uB9AC\uAE30+"
+  - key: card.li_booze_splash_plus.desc
+    value: "\uCDE8\uAD8C. \uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4.
+      \uCDE8\uAE30\uAC00 \uC788\uC73C\uBA74 1 \uC18C\uBAA8\uD574 2\uD68C \uD0C0\uACA9\uD558\uACE0
+      \uD0C0\uACA9\uB2F9 \uD53C\uD574 +3, \uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uC57D\uD654
+      1\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.li_ultimate_plus.name
+    value: "\uCDE8\uD638\uACA9\uD30C\uC0B0+"
+  - key: card.li_ultimate_plus.desc
+    value: "\uCDE8\uAE30\uB97C \uBAA8\uB450 \uC18C\uBAA8\uD574 \uADF8 \uC218\uB9CC\uD07C
+      8 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4. 3 \uC774\uC0C1\uC774\uBA74 \uC801\uC758
+      \uD589\uB3D9\uC744 \uCDE8\uC18C\uD569\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.shoichi_q2_plus.name
+    value: "\uB2E8\uAC80 \uBD84\uC0AC+"
+  - key: card.shoichi_q2_plus.desc
+    value: "\uD1A0\uD070. \uD53C\uD574\uB97C 6 \uC90D\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uBE44\uC57D 1\uC7A5\uC744 \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4.
+      \uC18C\uBA78."
+  - key: card.shoichi_pyori_plus.name
+    value: "\uD45C\uB9AC+"
+  - key: card.shoichi_pyori_plus.desc
+    value: "\uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4. \uB2E8\uAC80 \uBD84\uC0AC+\uB97C
+      \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_negotiation_plus.name
+    value: "\uD611\uC0C1+"
+  - key: card.shoichi_negotiation_plus.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 5 \uC5BB\uC2B5\uB2C8\uB2E4. \uBE44\uC57D 1\uC7A5\uC744
+      \uC190\uC5D0 \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_ultimate_plus.name
+    value: "\uBB34\uC790\uBE44+"
+  - key: card.shoichi_ultimate_plus.desc
+    value: "\uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4. \uBE44\uC57D 4\uC7A5\uC744 \uC190\uC5D0
+      \uB193\uC2B5\uB2C8\uB2E4."
+  - key: card.eva_light_triad_plus.name
+    value: "\uBE5B\uC758 \uD2B8\uB77C\uC774\uC5B4\uB4DC+"
+  - key: card.eva_light_triad_plus.desc
+    value: "\uD53C\uD574\uB97C 4\uC529 2\uBC88 \uC90D\uB2C8\uB2E4. VF 3\uC744 \uCDA9\uC804\uD569\uB2C8\uB2E4."
+  - key: card.eva_binding_light_plus.name
+    value: "\uC18D\uBC15\uC758 \uBE5B+"
+  - key: card.eva_binding_light_plus.desc
+    value: "VF 6 \uC18C\uBAA8. \uC801\uC5D0\uAC8C \uC57D\uD654 3\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4.
+      \uC18C\uBA78."
+  - key: card.eva_ultimate_plus.name
+    value: "VF \uBC29\uCD9C+"
+  - key: card.eva_ultimate_plus.desc
+    value: "VF\uB97C \uBAA8\uB450 \uC18C\uBAA8\uD569\uB2C8\uB2E4(\uCD5C\uC18C 3).
+      VF 1\uB2F9 \uD53C\uD574\uB97C 4 \uC90D\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_kihap_plus.name
+    value: "\uAE30\uD569+"
+  - key: card.common_kihap_plus.desc
+    value: "\uC774\uBC88 \uD134 \uB3D9\uC548 \uD798 2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.shoichi_deadly_prep_plus.name
+    value: "\uCE58\uBA85\uC801 \uC900\uBE44+"
+  - key: card.shoichi_deadly_prep_plus.desc
+    value: "\uC774\uBC88 \uD134 \uB3D9\uC548 \uD798 4\uB97C \uC5BB\uC2B5\uB2C8\uB2E4.
+      \uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.common_battle_focus_plus.name
+    value: "\uC804\uD22C \uC9D1\uC911+"
+  - key: card.common_battle_focus_plus.desc
+    value: "\uC5D0\uB108\uC9C0\uB97C 2 \uC5BB\uC2B5\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_reserve_plus.name
+    value: "\uC5EC\uB825 \uCD95\uC801+"
+  - key: card.common_reserve_plus.desc
+    value: "\uB2E4\uC74C \uD134 \uC2DC\uC791 \uC2DC \uC5D0\uB108\uC9C0\uB97C 3 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: card.common_tactical_draw_plus.name
+    value: "\uC804\uC220 \uC7AC\uC815\uBE44+"
+  - key: card.common_tactical_draw_plus.desc
+    value: "\uCE74\uB4DC\uB97C 4\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+  - key: card.common_quick_search_plus.name
+    value: "\uBE60\uB978 \uD0D0\uC0C9+"
+  - key: card.common_quick_search_plus.desc
+    value: "\uCE74\uB4DC\uB97C 3\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uC18C\uBA78."
+  - key: card.common_bash_plus.name
+    value: "\uAC15\uD0C0+"
+  - key: card.common_bash_plus.desc
+    value: "\uD53C\uD574\uB97C 13 \uC90D\uB2C8\uB2E4. \uC801\uC5D0\uAC8C \uCDE8\uC57D
+      3\uD134\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  - key: card.common_twin_strike_plus.name
+    value: "\uC5F0\uC18D \uBCA0\uAE30+"
+  - key: card.common_twin_strike_plus.desc
+    value: "\uD53C\uD574\uB97C 5\uC529 2\uBC88 \uC90D\uB2C8\uB2E4."
+  - key: card.common_cleave_plus.name
+    value: "\uD68C\uC804 \uBCA0\uAE30+"
+  - key: card.common_cleave_plus.desc
+    value: "\uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4."
+  - key: card.common_dagger_throw_plus.name
+    value: "\uB2E8\uAC80 \uD22C\uCC99+"
+  - key: card.common_dagger_throw_plus.desc
+    value: "\uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4. \uCE74\uB4DC\uB97C 1\uC7A5
+      \uBF51\uACE0 1\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: card.common_acrobatics_plus.name
+    value: "\uACE1\uC608+"
+  - key: card.common_acrobatics_plus.desc
+    value: "\uCE74\uB4DC\uB97C 3\uC7A5 \uBF51\uACE0 \uC190\uC5D0\uC11C 1\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: card.common_prepared_plus.name
+    value: "\uC0AC\uC804 \uC900\uBE44+"
+  - key: card.common_prepared_plus.desc
+    value: "\uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uACE0 \uC190\uC5D0\uC11C 2\uC7A5 \uBC84\uB9BD\uB2C8\uB2E4."
+  - key: mat.life_tree.name
+    value: "\uC0DD\uBA85\uC758 \uB098\uBB34"
+  - key: mat.meteorite.name
+    value: "\uC6B4\uC11D"
+  - key: mat.mithril.name
+    value: "\uBBF8\uC2A4\uB9B4"
+  - key: mat.force_core.name
+    value: "\uD3EC\uC2A4 \uCF54\uC5B4"
+  - key: mat.blood_pack.name
+    value: "\uD608\uC561\uD329"
+  - key: equip.li_old_staff.name
+    value: "\uB0A1\uC740 \uBD09"
+  - key: equip.shoichi_twin_daggers.name
+    value: "\uC30D\uB2E8\uAC80"
+  - key: equip.eva_training_pistol.name
+    value: "\uD6C8\uB828\uC6A9 \uAD8C\uCD1D"
+  - key: card.li_weapon_d_iron.name
+    value: "\uB9F9\uB8E1\uACFC\uAC15\xB7\uCCA0"
+  - key: card.li_weapon_d_iron.desc
+    value: "\uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9 \uB300\uAE30
+      2\uD134."
+  - key: card.li_weapon_d_meteor.name
+    value: "\uC720\uC131\uB099\uD558"
+  - key: card.li_weapon_d_meteor.desc
+    value: "\uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 6 \uC90D\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.shoichi_weapon_d_iron.name
+    value: "\uAC15\uCCA0 \uB9DD\uD1A0"
+  - key: card.shoichi_weapon_d_iron.desc
+    value: "\uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      1\uC744 \uC5BB\uC2B5\uB2C8\uB2E4. \uBC29\uC5B4\uB3C4\uB97C 5 \uC5BB\uC2B5\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.shoichi_weapon_d_meteor.name
+    value: "\uC6B4\uCCA0 \uB09C\uBB34"
+  - key: card.shoichi_weapon_d_meteor.desc
+    value: "\uCE74\uB4DC\uB97C 1\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.eva_weapon_d_iron.name
+    value: "\uAC15\uD654 \uC18C\uC6A9\uB3CC\uC774"
+  - key: card.eva_weapon_d_iron.desc
+    value: "VF 3\uC744 \uCDA9\uC804\uD569\uB2C8\uB2E4. \uD53C\uD574\uB97C 7 \uC90D\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.eva_weapon_d_meteor.name
+    value: "\uC720\uC131\uC6B0 \uC0AC\uACA9"
+  - key: card.eva_weapon_d_meteor.desc
+    value: "VF 2\uB97C \uCDA9\uC804\uD569\uB2C8\uB2E4. \uBAA8\uB4E0 \uC801\uC5D0\uAC8C
+      \uD53C\uD574\uB97C 4 \uC90D\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.li_weapon_d_legend.name
+    value: "\uC6A9\uAD8C\uD48D"
+  - key: card.li_weapon_d_legend.desc
+    value: "\uD53C\uD574\uB97C 7\uC529 2\uBC88 \uC90D\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9
+      \uB300\uAE30 2\uD134."
+  - key: card.shoichi_weapon_d_legend.name
+    value: "\uC6D4\uAD11 \uB09C\uBB34"
+  - key: card.shoichi_weapon_d_legend.desc
+    value: "\uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4. \uBD80\uB2F9\uC774\uB4DD
+      2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: card.eva_weapon_d_legend.name
+    value: "\uD3EC\uC2A4 \uBE14\uB798\uC2A4\uD2B8"
+  - key: card.eva_weapon_d_legend.desc
+    value: "VF 4\uB97C \uCDA9\uC804\uD569\uB2C8\uB2E4. \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4.
+      \uC7AC\uC0AC\uC6A9 \uB300\uAE30 2\uD134."
+  - key: equip.li_iron_staff.name
+    value: "\uBBF8\uC2A4\uB9B4 \uBD09"
+  - key: equip.li_meteor_staff.name
+    value: "\uC720\uC131\uBD09"
+  - key: equip.li_dragon_staff.name
+    value: "\uC6A9\uB9B0\uBD09"
+  - key: equip.li_blood_staff.name
+    value: "\uD608\uB8E1\uBD09"
+  - key: equip.shoichi_steel_daggers.name
+    value: "\uBBF8\uC2A4\uB9B4 \uC30D\uB2E8\uAC80"
+  - key: equip.shoichi_meteor_daggers.name
+    value: "\uC6B4\uCCA0 \uB2E8\uAC80"
+  - key: equip.shoichi_moonlight_daggers.name
+    value: "\uC6D4\uAD11 \uB2E8\uAC80"
+  - key: equip.shoichi_blood_daggers.name
+    value: "\uD608\uC6D4 \uB2E8\uAC80"
+  - key: equip.eva_reinforced_pistol.name
+    value: "\uBBF8\uC2A4\uB9B4 \uAD8C\uCD1D"
+  - key: equip.eva_meteor_rifle.name
+    value: "\uC6B4\uC11D \uC18C\uCD1D"
+  - key: equip.eva_force_rifle.name
+    value: "\uD3EC\uC2A4 \uB77C\uC774\uD50C"
+  - key: equip.eva_blood_rifle.name
+    value: "\uBE14\uB7EC\uB4DC \uB77C\uC774\uD50C"
+  - key: equip.body_windbreaker.name
+    value: "\uC708\uB4DC\uBE0C\uB808\uC774\uCEE4"
+  - key: equip.body_mithril_plate.name
+    value: "\uBBF8\uC2A4\uB9B4 \uD749\uAC11"
+  - key: equip.body_force_armor.name
+    value: "\uD3EC\uC2A4 \uC544\uBA38"
+  - key: equip.body_blood_armor.name
+    value: "\uD608\uAC11"
+  - key: equip.head_hairband.name
+    value: "\uBA38\uB9AC\uB760"
+  - key: equip.head_meteor_helm.name
+    value: "\uC6B4\uC11D \uD22C\uAD6C"
+  - key: equip.head_world_tree_crown.name
+    value: "\uC138\uACC4\uC218 \uAD00"
+  - key: equip.head_blood_crown.name
+    value: "\uD608\uAD00"
+  - key: equip.arm_leather_bracelet.name
+    value: "\uAC00\uC8FD \uD314\uCC0C"
+  - key: equip.arm_force_gauntlet.name
+    value: "\uD3EC\uC2A4 \uAC74\uD2C0\uB9BF"
+  - key: equip.arm_meteor_bracer.name
+    value: "\uC6B4\uC11D \uD314\uCC0C"
+  - key: equip.arm_bloodstone_bracer.name
+    value: "\uD608\uC11D \uD314\uCC0C"
+  - key: equip.leg_running_shoes.name
+    value: "\uB7EC\uB2DD\uD654"
+  - key: equip.leg_life_boots.name
+    value: "\uC0DD\uBA85\uC758 \uC7A5\uD654"
+  - key: equip.leg_mithril_boots.name
+    value: "\uBBF8\uC2A4\uB9B4 \uBD80\uCE20"
+  - key: equip.leg_blood_boots.name
+    value: "\uD608\uC8FC \uBD80\uCE20"
+  - key: char.li_dailin.name
+    value: "\uB9AC\uB2E4\uC774\uB9B0"
+  - key: char.li_dailin.role
+    value: "\uCDE8\uAD8C \uACA9\uD22C\uAC00"
+  - key: char.li_dailin.summary
+    value: "\uCDE8\uAE30\uB97C \uC313\uC544 \uC5F0\uD0C0\uB97C \uD37C\uBD93\uC2B5\uB2C8\uB2E4.
+      \uACFC\uC74C\uD558\uBA74 \uCE74\uB4DC\uAC00 \uBD09\uC778\uB429\uB2C8\uB2E4."
+  - key: char.shoichi.name
+    value: "\uC1FC\uC774\uCE58"
+  - key: char.shoichi.role
+    value: "\uB2E8\uAC80 \uC554\uC0B4\uC790"
+  - key: char.shoichi.summary
+    value: "\uBE44\uC57D\uC744 \uBE60\uB974\uAC8C \uC0AC\uC6A9\uD574 \uBD80\uB2F9\uC774\uB4DD\uC744
+      \uC313\uACE0, 5\uC2A4\uD0DD\uB9C8\uB2E4 \uBB34\uB8CC \uBE44\uC57D\uC744 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: char.eva.name
+    value: "\uC774\uBC14"
+  - key: char.eva.role
+    value: "VF \uC870\uC885\uC0AC"
+  - key: char.eva.summary
+    value: "VF \uAC8C\uC774\uC9C0\uB97C \uCDA9\uC804\uD574 \uAC15\uB825\uD55C \uAE30\uC220\uC744
+      \uC0AC\uC6A9\uD569\uB2C8\uB2E4."
+  - key: item.food_baked_potato.name
+    value: "\uB9CC\uB144 \uC218\uD504"
+  - key: item.food_baked_potato.desc
+    value: "\uC624\uB798 \uB053\uC778 \uB9CC\uB144 \uC218\uD504. \uC804\uD22C \uBC16\uC5D0\uC11C
+      \uCCB4\uB825\uC744 15 \uD68C\uBCF5\uD569\uB2C8\uB2E4. \uC74C\uC2DD\uC740 \uCD5C\uB300
+      2\uAC1C\uAE4C\uC9C0 \uC18C\uC9C0\uD569\uB2C8\uB2E4."
+  - key: item.potion_berserker.name
+    value: "\uAD11\uC804\uC0AC\uC758 \uBB3C\uC57D"
+  - key: item.potion_berserker.desc
+    value: "\uC774\uBC88 \uD134 \uB3D9\uC548 \uD798 3\uC744 \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: item.potion_steel.name
+    value: "\uAC15\uCCA0\uC758 \uBB3C\uC57D"
+  - key: item.potion_steel.desc
+    value: "\uBC29\uC5B4\uB3C4\uB97C 10 \uC5BB\uC2B5\uB2C8\uB2E4. \uC774\uBC88 \uD134
+      \uB3D9\uC548 \uBBFC\uCCA9 2\uB97C \uC5BB\uC2B5\uB2C8\uB2E4."
+  - key: enemy.chicken.name
+    value: "\uB2ED"
+  - key: enemy.elite_chicken.name
+    value: "\uBCC0\uC774 \uB2ED"
+  - key: enemy.wild_dog.name
+    value: "\uB4E4\uAC1C"
+  - key: enemy.mutant_dog.name
+    value: "\uBCC0\uC774 \uB4E4\uAC1C"
+  - key: enemy.bat.name
+    value: "\uBC15\uC950"
+  - key: enemy.boar.name
+    value: "\uBA67\uB3FC\uC9C0"
+  - key: enemy.wolf.name
+    value: "\uB291\uB300"
+  - key: enemy.bear.name
+    value: "\uACF0"
+  - key: enemy.mutant_bear.name
+    value: "\uBCC0\uC774 \uACF0"
+  - key: enemy.alpha.name
+    value: "\uC54C\uD30C"
+  - key: enemy.omega.name
+    value: "\uC624\uBA54\uAC00"
+  - key: enemy.wickeline.name
+    value: "\uC704\uD074\uB77C\uC778"
+  - key: status.bleed.name
+    value: "\uCD9C\uD608"
+  - key: status.bleed.desc
+    value: "\uD134 \uC2DC\uC791 \uC2DC \uCD9C\uD608 \uC218\uCE58\uB9CC\uD07C \uCCB4\uB825\uC744
+      \uC783\uACE0(\uBC29\uC5B4\uB3C4 \uBB34\uC2DC), \uCD9C\uD608\uC774 1 \uAC10\uC18C\uD569\uB2C8\uB2E4."
+  - key: status.stun.name
+    value: "\uAE30\uC808"
+  - key: status.stun.desc
+    value: "\uB2E4\uC74C \uD134\uC5D0 \uC5D0\uB108\uC9C0\uAC00 0\uC774 \uB418\uACE0
+      \uCE74\uB4DC\uB97C \uC0AC\uC6A9\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4. \uD134
+      \uC885\uB8CC \uC2DC \uD574\uC81C\uB429\uB2C8\uB2E4."
+  - key: intent.charge
+    value: "\uAC15\uD0C0 \uC900\uBE44 \uC911"
+  - key: intent.heavy_slam
+    value: "\uAC15\uD0C0"
+  - key: intent.pack_buff
+    value: "\uBB34\uB9AC \uAC15\uD654"
+  - key: region.ch1
+    value: "\uC232"
+  - key: region.ch2
+    value: "\uD559\uAD50"
+  - key: region.ch3
+    value: "\uC5F0\uAD6C\uC18C"

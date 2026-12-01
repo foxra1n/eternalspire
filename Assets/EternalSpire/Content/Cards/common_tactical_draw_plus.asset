@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 105f96cc29b49984ba3434d86f5a431c, type: 3}
+  m_Name: common_tactical_draw_plus
+  m_EditorClassIdentifier: EternalSpire.Data::EternalSpire.Data.CardDef
+  id: common_tactical_draw_plus
+  nameKey: card.common_tactical_draw_plus.name
+  descriptionKey: card.common_tactical_draw_plus.desc
+  art: {fileID: 0}
+  type: 1
+  rarity: 1
+  owner: 0
+  target: 1
+  cost: 1
+  cooldownTurns: 0
+  timedSeconds: 0
+  keywords: 0
+  effects:
+  - rid: 371121059100098641
+  upgraded: {fileID: 0}
+  allyId: 
+  weaponSkillSlot: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 371121059100098641
+      type: {class: DrawCardsEffect, ns: EternalSpire.Effects, asm: EternalSpire.Core}
+      data:
+        Count: 4

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1516b729a737e4d43b4bc722c6371442, type: 3}
+  m_Name: li_dailin
+  m_EditorClassIdentifier: EternalSpire.Data::EternalSpire.Data.CharacterDef
+  id: li_dailin
+  hero: 1
+  nameKey: char.li_dailin.name
+  roleKey: char.li_dailin.role
+  summaryKey: char.li_dailin.summary
+  portrait: {fileID: 21300000, guid: defa693972dd0ec489493928b5dddb36, type: 3}
+  sdSprite: {fileID: 21300000, guid: 623c19b189ed3e44e9050043f5641f70, type: 3}
+  icon: {fileID: 21300000, guid: 623c19b189ed3e44e9050043f5641f70, type: 3}
+  accentColor: {r: 0.86, g: 0.32, b: 0.24, a: 1}
+  maxHp: 80
+  startingCredits: 100
+  starterDeck:
+  - {fileID: 11400000, guid: 34bc739565588d94085ace3e007119d4, type: 2}
+  - {fileID: 11400000, guid: 34bc739565588d94085ace3e007119d4, type: 2}
+  - {fileID: 11400000, guid: 34bc739565588d94085ace3e007119d4, type: 2}
+  - {fileID: 11400000, guid: 34bc739565588d94085ace3e007119d4, type: 2}
+  - {fileID: 11400000, guid: 48dfb3257c4ed7c4a968137aa06a942d, type: 2}
+  - {fileID: 11400000, guid: 48dfb3257c4ed7c4a968137aa06a942d, type: 2}
+  - {fileID: 11400000, guid: 48dfb3257c4ed7c4a968137aa06a942d, type: 2}
+  - {fileID: 11400000, guid: 48dfb3257c4ed7c4a968137aa06a942d, type: 2}
+  - {fileID: 11400000, guid: 3ce8d72fdec1b6b44b39d57af5cb2dd7, type: 2}
+  - {fileID: 11400000, guid: 846a1ab09d754da4dbb11ef0b073d0a9, type: 2}
+  - {fileID: 11400000, guid: 213749af76ad9b34182d802ad458e8e4, type: 2}
+  - {fileID: 11400000, guid: 14ab74c37637ed841affe6f3b89cb60b, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 5e5627522e66d64489e0f2ee33801876, type: 2}
+  startingArmor:
+  - {fileID: 11400000, guid: 2a589eb3beb29eb41815264adc88f19e, type: 2}
+  - {fileID: 11400000, guid: 4a2f47a11cb05dc4ebfb5f7ec98e2d0b, type: 2}
+  - {fileID: 11400000, guid: fc5a79685e7a4534da31778881a9decd, type: 2}
+  - {fileID: 11400000, guid: 662e8efbadaa1c148aff52991658b2a0, type: 2}
+  signaturePreviewCards:
+  - {fileID: 11400000, guid: 3ce8d72fdec1b6b44b39d57af5cb2dd7, type: 2}
+  - {fileID: 11400000, guid: 846a1ab09d754da4dbb11ef0b073d0a9, type: 2}
+  - {fileID: 11400000, guid: 213749af76ad9b34182d802ad458e8e4, type: 2}
+  mechanicCard: {fileID: 11400000, guid: 409f8daf1292da34ca677b22037c6b9b, type: 2}

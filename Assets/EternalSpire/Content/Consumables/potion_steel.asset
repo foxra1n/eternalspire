@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3defd7e5f616e604fb53b0e2d3970eb0, type: 3}
+  m_Name: potion_steel
+  m_EditorClassIdentifier: EternalSpire.Data::EternalSpire.Data.ConsumableDef
+  id: potion_steel
+  nameKey: item.potion_steel.name
+  descriptionKey: item.potion_steel.desc
+  icon: {fileID: 0}
+  kind: 0
+  window: 0
+  heal: 0
+  effects:
+  - rid: 371121059100098615
+  - rid: 371121059100098616
+  references:
+    version: 2
+    RefIds:
+    - rid: 371121059100098615
+      type: {class: GainBlockEffect, ns: EternalSpire.Effects, asm: EternalSpire.Core}
+      data:
+        Amount: 10
+    - rid: 371121059100098616
+      type: {class: ApplyStatusEffect, ns: EternalSpire.Effects, asm: EternalSpire.Core}
+      data:
+        StatusId: dexterity
+        Stacks: 2
+        Duration: 1
+        Target: 1
