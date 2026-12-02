@@ -4,6 +4,10 @@
 
 > *개발 상태: 코어 전투 루프, 챕터 맵/이벤트, 5슬롯 장비·진화 시스템, 세이브/로드, EditMode 단위·회귀 테스트 구현 완료 (UI/콘텐츠 폴리싱 진행 중)*
 
+## 플레이 데모 (Play Mode)
+
+![EternalSpire Gameplay Demo](Docs/media/gameplay_demo.gif)
+
 ---
 
 ## 주요 특징 (Key Features)
@@ -54,6 +58,14 @@ Assets/EternalSpire/
 - **Engine**: Unity `6000.5.0f1` (Universal 2D URP `17.5.0`, Input System `1.19.0`, uGUI `2.5.0`)
 - **Language**: C#
 - **Testing**: Unity Test Framework (EditMode)
+
+---
+
+## 테스트 검증 (EditMode 336 / 336 Passed)
+
+`Unity Test Framework (EditMode)` 기준 **21개 테스트 스위트, 총 336개 테스트 전체 통과 (0 Failed, 2.68s)**:
+
+![EditMode Test Results](Docs/media/editmode_tests.png)
 
 ---
 
